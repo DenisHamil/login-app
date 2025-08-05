@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel Administrativo</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <div class="dashboard">
+    <aside class="sidebar">
+      <h2>Admin</h2>
+      <nav>
+        <ul>
+          <li><a href="#" onclick="mostrarSeccion('inicio')">Inicio</a></li>
+          <li><a href="#" onclick="mostrarSeccion('usuarios')">Usuarios</a></li>
+          <li><a href="#" onclick="mostrarSeccion('estadisticas')">Estadísticas</a></li>
+          <li><a href="#" onclick="mostrarSeccion('config')">Configuración</a></li>
+          <li><a href="index.html">Cerrar sesión</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <header>
+        <h1>Panel Administrativo</h1>
+        <p>Bienvenido, admin</p>
+      </header>
+
+      <section id="inicio" class="seccion activa">
+        <h2>Inicio</h2>
+        <p>Bienvenido al panel de control. Selecciona una sección del menú.</p>
+      </section>
+
+      <section id="usuarios" class="seccion">
+        <h2>Gestión de Usuarios</h2>
+        <ul>
+          <li>Usuario 1 - Activo</li>
+          <li>Usuario 2 - Inactivo</li>
+          <li>Usuario 3 - Activo</li>
+        </ul>
+      </section>
+
+      <section id="estadisticas" class="seccion">
+        <h2>Estadísticas</h2>
+        <p>Total de accesos: 150</p>
+        <p>Sesiones activas: 5</p>
+        <p>Último acceso: hoy</p>
+      </section>
+
+      <section id="config" class="seccion">
+        <h2>Configuración</h2>
+        <p>Modo oscuro: <em>No disponible</em></p>
+        <p>Notificaciones: activadas</p>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    function mostrarSeccion(id) {
+      document.querySelectorAll('.seccion').forEach(sec => sec.classList.remove('activa'));
+      document.getElementById(id).classList.add('activa');
+    }
+  </script>
+</body>
+</html>
