@@ -15,10 +15,10 @@ document.getElementById('loginForm').addEventListener('submit', function (e) {
     message.style.color = '#27ae60';
     message.textContent = `Bienvenido, ${username}!`;
 
-    // (Opcional) Guardar sesión en localStorage
+    // Guardar usuario en localStorage
     localStorage.setItem('user', username);
 
-    // Redirigir al dashboard luego de 1 segundo
+    // Redirigir al dashboard después de un breve mensaje
     setTimeout(() => {
       window.location.href = 'admin.html';
     }, 1000);
